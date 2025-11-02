@@ -1,0 +1,37 @@
+# תוצרי בנייה
+####################
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.pdb
+*.suo
+*.user
+*.bak
+*.ncb
+*.sbr
+*.bsc
+*.log
+*.zip
+*.rar
+*.7z
+Thumbs.db
+*.DS_Store
+
+# תיקיות מנהל חבילות (Package Manager)
+######################################
+packages/
+node_modules/
+
+# קבצי IDE (כמו Visual Studio או VS Code)
+######################################
+.vs/
+.vscode/
+*.cache
+*.sdf
+*.vssscc
+*.vspscc
+*.vshost.*
